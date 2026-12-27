@@ -1,0 +1,102 @@
+{
+  "network": "Bittensor Testnet",
+  "netuid": 804,
+  "subnet_name": "Pressmark",
+  "state": "started",
+  "registered_at_block": 8755416,
+  "latest_block": 8755520,
+  "tempo": 360,
+  "commit_reveal_weights_enabled": true,
+  "commit_reveal_period": 1,
+  "weights_rate_limit": 100,
+  "owner_coldkey": "5FU4YXZxBnACEbyByjURQAXtkBkJYKjveZjuZebkrBNvt8yH",
+  "validator_hotkey": "5D1zWhtPAR456DWW9Pn3dZKGSs1TQg3zoy9BTEmcnGxxEHE5",
+  "miner_hotkey": "5FeSSbUBN4QypsvU8UJRxhAtmjjQuZyHpSEBXK98RDfAbbZ2",
+  "remaining_free_tao": 6.003379656,
+  "stake_value_tao": 4.007099498,
+  "total_value_tao": 10.010479154,
+  "identity": {
+    "subnet_name": "Pressmark",
+    "github_repo": "https://github.com/silizabusiness/pressmark",
+    "subnet_url": "https://silizabusiness.github.io/pressmark/",
+    "description": "Commit-before-holdout verifiable lossless compression subnet beating zstd-19, brotli-11, and lzma-9 with SHA-256 verification and UID 0 burn."
+  },
+  "weights_submission": {
+    "status": "ON-CHAIN COMMITTED (UID 1 = 1.0, extrinsic 8755520-0006, drand reveal_round 35203069)",
+    "extrinsic_id": "8755520-0006",
+    "block_hash": "0x0d2330ab84a8010d818670cabade794c40084a8884556c33021e250fdb58a5e2",
+    "block": 8755520,
+    "uids": [
+      1
+    ],
+    "weights": [
+      1
+    ],
+    "version_key": 0,
+    "reveal_round": 35203069
+  },
+  "metagraph_snapshot": {
+    "block": 8755520,
+    "num_uids": 2,
+    "hotkeys": [
+      "5D1zWhtPAR456DWW9Pn3dZKGSs1TQg3zoy9BTEmcnGxxEHE5",
+      "5FeSSbUBN4QypsvU8UJRxhAtmjjQuZyHpSEBXK98RDfAbbZ2"
+    ],
+    "active": [
+      true,
+      true
+    ],
+    "block_at_registration": [
+      8755416,
+      8755421
+    ],
+    "last_update": [
+      8755520,
+      8755421
+    ],
+    "alpha_stake_uid0": 477366003196,
+    "alpha_stake_uid1": 0,
+    "tao_in": 3988913327,
+    "alpha_in": 475199464768,
+    "alpha_out": 568366003196,
+    "pending_alpha_emission": 37909188271
+  },
+  "extrinsics": [
+    {
+      "action": "subnet.create",
+      "extrinsic_id": "8755416-0006",
+      "block_hash": "0x7223b305183e3ddab149395d8a1a2617786e3b3d9b13ef2ae456d3b8db7856d5",
+      "details": "Registered NetUID 804 (1.0 TAO burn cost, UID 0 = validator)"
+    },
+    {
+      "action": "subnet.register",
+      "extrinsic_id": "8755421-0007",
+      "block_hash": "0xad797ea889555bc44c7793871947946f1ab84bb379d6b0c1e3b5a336bc50d952",
+      "details": "Registered miner hotkey as UID 1 on NetUID 804"
+    },
+    {
+      "action": "hparams.start",
+      "extrinsic_id": "8755429-0007",
+      "block_hash": "0x641dccdda5832a8dca46dfee9dcb128259dbf69770d74330e5dd7ddeca7b7b19",
+      "details": "Activated subnet alpha token & emissions on NetUID 804"
+    },
+    {
+      "action": "stake.add",
+      "extrinsic_id": "8755438-0007",
+      "block_hash": "0x2b444104550932f42aa60667be1f15eeefd06682b2e393320424890ea188b394",
+      "details": "Staked 2.0 TAO onto validator hotkey (UID 0) on NetUID 804"
+    },
+    {
+      "action": "hparams.set-identity",
+      "extrinsic_id": "8755443-0006",
+      "block_hash": "0xae382d565c6e26ee989bc3231c48022136dff1a908c63a25bdaf858a753363f1",
+      "details": "Published on-chain identity: Pressmark + GitHub + GitHub Pages URL"
+    },
+    {
+      "action": "tx.set-weights",
+      "extrinsic_id": "8755520-0006",
+      "block_hash": "0x0d2330ab84a8010d818670cabade794c40084a8884556c33021e250fdb58a5e2",
+      "details": "Committed weights {1: 1.0} via drand timelock (reveal_round 35203069)"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# Bittensor wallets & secrets (NEVER commit)
+.bt-wallets/
+*.key
+*.pem
+*.secret
+.env
+.env.*
+coldkey
+hotkey
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

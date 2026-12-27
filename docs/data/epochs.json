@@ -1,0 +1,342 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "domain": "btcusdt_1m_candles",
+      "commit_deadline": 1760000000.0,
+      "baselines": {
+        "raw_bytes": 505184,
+        "raw_sha256": "8d37d5dff55fe85fd5d27c5939f8b06eeb9f298d0b951803e81be0acb181b594",
+        "best_name": "brotli-11",
+        "best_bytes": 116654,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 122584,
+            "compress_sec": 0.133973,
+            "decompress_sec": 0.000555,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 116654,
+            "compress_sec": 0.835719,
+            "decompress_sec": 0.002098,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 116744,
+            "compress_sec": 0.187722,
+            "decompress_sec": 0.007228,
+            "verified_lossless": true
+          }
+        }
+      },
+      "burned_to_uid0": false,
+      "winner_uid": 1,
+      "winner_label": "incumbent_basic_delta",
+      "weights": {
+        "1": 1.0
+      },
+      "evaluations": [
+        {
+          "uid": 1,
+          "label": "incumbent_basic_delta",
+          "canonical_codec_id": "d7a9796f264c3cd0094b0597b5a0bcc521a92af555f7ff96172d58ae084399fc",
+          "accepted": true,
+          "rejection_reason": "ACCEPTED",
+          "total_wire_bytes": 107411,
+          "net_savings_bytes": 9243,
+          "net_savings_ratio": 0.079234,
+          "net_savings_pct": 7.9234,
+          "raw_score": 0.00627808,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "domain": "btcusdt_1m_candles",
+      "commit_deadline": 1760000600.0,
+      "baselines": {
+        "raw_bytes": 505184,
+        "raw_sha256": "8d37d5dff55fe85fd5d27c5939f8b06eeb9f298d0b951803e81be0acb181b594",
+        "best_name": "brotli-11",
+        "best_bytes": 116654,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 122584,
+            "compress_sec": 0.140165,
+            "decompress_sec": 0.000554,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 116654,
+            "compress_sec": 0.848513,
+            "decompress_sec": 0.002078,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 116744,
+            "compress_sec": 0.199449,
+            "decompress_sec": 0.00722,
+            "verified_lossless": true
+          }
+        }
+      },
+      "burned_to_uid0": false,
+      "winner_uid": 2,
+      "winner_label": "challenger_structural_ohlc",
+      "weights": {
+        "1": 0.107909,
+        "2": 0.892091
+      },
+      "evaluations": [
+        {
+          "uid": 1,
+          "label": "incumbent_basic_delta",
+          "canonical_codec_id": "d7a9796f264c3cd0094b0597b5a0bcc521a92af555f7ff96172d58ae084399fc",
+          "accepted": true,
+          "rejection_reason": "ACCEPTED",
+          "total_wire_bytes": 107411,
+          "net_savings_bytes": 9243,
+          "net_savings_ratio": 0.079234,
+          "net_savings_pct": 7.9234,
+          "raw_score": 0.00627808,
+          "weight": 0.107909
+        },
+        {
+          "uid": 2,
+          "label": "challenger_structural_ohlc",
+          "canonical_codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058",
+          "accepted": true,
+          "rejection_reason": "ACCEPTED",
+          "total_wire_bytes": 90078,
+          "net_savings_bytes": 26576,
+          "net_savings_ratio": 0.227819,
+          "net_savings_pct": 22.7819,
+          "raw_score": 0.05190151,
+          "weight": 0.892091
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "domain": "btcusdt_1m_candles_redteam",
+      "commit_deadline": 1760001200.0,
+      "baselines": {
+        "raw_bytes": 505184,
+        "raw_sha256": "8d37d5dff55fe85fd5d27c5939f8b06eeb9f298d0b951803e81be0acb181b594",
+        "best_name": "brotli-11",
+        "best_bytes": 116654,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 122584,
+            "compress_sec": 0.161294,
+            "decompress_sec": 0.000561,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 116654,
+            "compress_sec": 0.86534,
+            "decompress_sec": 0.002089,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 116744,
+            "compress_sec": 0.189485,
+            "decompress_sec": 0.007202,
+            "verified_lossless": true
+          }
+        }
+      },
+      "burned_to_uid0": false,
+      "winner_uid": 2,
+      "winner_label": "honest_structural_ohlc",
+      "weights": {
+        "2": 1.0
+      },
+      "evaluations": [
+        {
+          "uid": 2,
+          "label": "honest_structural_ohlc",
+          "canonical_codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058",
+          "accepted": true,
+          "rejection_reason": "ACCEPTED",
+          "total_wire_bytes": 90078,
+          "net_savings_bytes": 26576,
+          "net_savings_ratio": 0.227819,
+          "net_savings_pct": 22.7819,
+          "raw_score": 0.05190151,
+          "weight": 1.0
+        },
+        {
+          "uid": 102,
+          "label": "sybil_clone",
+          "canonical_codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058",
+          "accepted": false,
+          "rejection_reason": "SYBIL_DUPLICATE_CODEC(first_uid=2)",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 103,
+          "label": "decompression_bomb",
+          "canonical_codec_id": "0722e437b42551360de0827449929848f3543deafcb95225b8e8e082e623b419",
+          "accepted": false,
+          "rejection_reason": "DECOMPRESSION_BOMB_OR_OOM: Decompression exceeded max_output_bytes cap (bomb defense)",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 104,
+          "label": "baseline_wrapper",
+          "canonical_codec_id": "b6a5ea23f5b7180f7ea5718e8e836958e46315c7ff991c9effbb8462665ce561",
+          "accepted": false,
+          "rejection_reason": "NO_NET_SAVINGS",
+          "total_wire_bytes": 116814,
+          "net_savings_bytes": -160,
+          "net_savings_ratio": -0.001372,
+          "net_savings_pct": -0.1372,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 105,
+          "label": "timeout_slow_decode",
+          "canonical_codec_id": "9f1eba28fd4677b4df2d1f6df64b41fe348c2cdd374140ddb4fed59ac8dde461",
+          "accepted": false,
+          "rejection_reason": "SANDBOX_TIMEOUT",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 106,
+          "label": "corrupt_sha256",
+          "canonical_codec_id": "6b537ec7274fe531040de0996a43c90457c411b02dcda5a674b937bced8c75f0",
+          "accepted": false,
+          "rejection_reason": "SHA256_MISMATCH",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 107,
+          "label": "calibration_overfitter",
+          "canonical_codec_id": "ed5702c6147cec858623ec7910f21250bac021bd00f9c2c1e1ed20d2ad088313",
+          "accepted": false,
+          "rejection_reason": "CODEC_RUNTIME_ERROR: const mismatch in col 8: expected 999999999, got 253",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 101,
+          "label": "copycat_post_reveal",
+          "canonical_codec_id": "",
+          "accepted": false,
+          "rejection_reason": "LATE_COMMIT_POST_REVEAL",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "domain": "regime_shift_unseen_schema",
+      "commit_deadline": 1760001800.0,
+      "baselines": {
+        "raw_bytes": 121369,
+        "raw_sha256": "31cbb01f4c20442523b8dad4252c1d71950147833eff4d3dd745a4c4442f66c0",
+        "best_name": "lzma-9",
+        "best_bytes": 7204,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 8139,
+            "compress_sec": 0.040319,
+            "decompress_sec": 9.6e-05,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 7628,
+            "compress_sec": 0.145436,
+            "decompress_sec": 0.000157,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 7204,
+            "compress_sec": 0.060308,
+            "decompress_sec": 0.000641,
+            "verified_lossless": true
+          }
+        }
+      },
+      "burned_to_uid0": true,
+      "winner_uid": null,
+      "winner_label": null,
+      "weights": {
+        "0": 1.0
+      },
+      "evaluations": [
+        {
+          "uid": 1,
+          "label": "incumbent_basic_delta",
+          "canonical_codec_id": "d7a9796f264c3cd0094b0597b5a0bcc521a92af555f7ff96172d58ae084399fc",
+          "accepted": false,
+          "rejection_reason": "CODEC_RUNTIME_ERROR: Array record length mismatch",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        },
+        {
+          "uid": 2,
+          "label": "challenger_structural_ohlc",
+          "canonical_codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058",
+          "accepted": false,
+          "rejection_reason": "CODEC_RUNTIME_ERROR: Array record length mismatch",
+          "total_wire_bytes": 0,
+          "net_savings_bytes": 0,
+          "net_savings_ratio": 0.0,
+          "net_savings_pct": 0.0,
+          "raw_score": 0.0,
+          "weight": 0.0
+        }
+      ]
+    }
+  ]
+}

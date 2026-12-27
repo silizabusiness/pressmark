@@ -1,0 +1,18 @@
+{
+  "domain": "btcusdt_aggtrades",
+  "title": "BTCUSDT Trade Ticks / aggTrades (Binance)",
+  "sample_rows": 50,
+  "pmrk_b64": "UE1SSwACAAA1DGg92Jr1PFg1LMFsHWJwfsyW30bWnEOngrJC12z719QXAAAAAAAA+QEAAJIBAADrAQAAAAAAAHsiYmFja2VuZCI6ImJyb3RsaSIsImJhY2tlbmRfbGV2ZWwiOjExLCJrZXlzIjpbImEiLCJwIiwicSIsImYiLCJsIiwiVCIsIm0iLCJNIl0sInJlY29yZF9mb3JtYXQiOiJvYmplY3QiLCJzY2hlbWFfdmVyc2lvbiI6MiwidHJhbnNmb3JtcyI6W3siY29sIjoiYSIsIm9wIjoiaW50X3N0ZXBfcmVzaWR1YWwiLCJzdGVwIjoxfSx7ImNvbCI6InAiLCJvcCI6ImRlY2ltYWxfc3RyX2RlbHRhIiwib3JkZXIiOjEsInNjYWxlIjo4fSx7ImNvbCI6InEiLCJvcCI6ImRlY2ltYWxfc3RyX2RlbHRhIiwib3JkZXIiOjEsInNjYWxlIjo4fSx7ImNvbCI6ImYiLCJvcCI6ImludF9kZWx0YSIsIm9yZGVyIjoxfSx7ImNvbCI6ImwiLCJvcCI6ImludF9yZWZfb2Zmc2V0Iiwib3JkZXIiOjAsInJlZl9jb2wiOiJmIn0seyJjb2wiOiJUIiwib3AiOiJpbnRfZGVsdGEiLCJvcmRlciI6MX0seyJjb2wiOiJtIiwib3AiOiJib29sX2JpdHBhY2sifSx7ImNvbCI6Ik0iLCJvcCI6ImNvbnN0IiwidmFsdWUiOnRydWV9XX0bFAIALgrsNotnNAJaATOztiY3CWFXGxR06fx+KZW/J8RBDGEQTyAYoPhPN5taxAHY4+anwg6s6XdgH7Btk3fKLOmBQw6ADoKnFlqkXayt2UNMKw0vkUbohOz6YirrDrS/re3ZFTP9AjlogN+S3JO2SxYGGElupzkHM+t/+yIAs1SmywzKeV/v/RUif3CEzBoaahKYouZ2uWjs87A1AGSfohty7hFa36oI26MEd30woyIaMiYlmFlScqvuGI3/2hTJr4CsHDo8LoV2p/9W99EfBW47SXY7uYhDVa/so5w+paJHUAwdQO+X5A+0IxcrrhhdBTMZwJRH6KMMpWIdwGtdUE7q+d2jFsLhpWp8fNz/Zf3vOioRzYTwW4WMDL7L9CqRXcaTIhVh5FcM9qBlA6avjkNSFwT+s09tEcDLPBLTzljjvIzlQXJWAJpxKcRLchjrc/vVOrq7bE8kTwyJk7NA5DjioIikXrMEb1kq4WySNQIHIEr1CEaCvSxAnSrAmTz4f9mGKaXPiOOAwhNJoAc+iQI=",
+  "meta": {
+    "orig_sha256": "350c683dd89af53c58352cc16c1d62707ecc96df46d69c43a782b242d76cfbd7",
+    "orig_size": 6100,
+    "spec_size": 505,
+    "payload_size": 402,
+    "header_size": 64,
+    "total_wire_bytes": 971,
+    "best_baseline_size": 491,
+    "net_savings_bytes": -480,
+    "net_savings_pct": -97.7597,
+    "codec_id": "6281dc44652c59054aa482f04e0dfb74da9a93b6e4d242da04ed149d8927ac31"
+  }
+}

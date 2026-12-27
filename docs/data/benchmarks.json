@@ -1,0 +1,200 @@
+{
+  "domains": [
+    {
+      "domain": "btcusdt_1m_candles",
+      "title": "BTCUSDT 1m Candles (Binance)",
+      "source_file": "btc_klines_1m.json",
+      "calibration_rows": 3000,
+      "holdout_rows": 3000,
+      "baselines": {
+        "raw_bytes": 505184,
+        "raw_sha256": "8d37d5dff55fe85fd5d27c5939f8b06eeb9f298d0b951803e81be0acb181b594",
+        "best_name": "brotli-11",
+        "best_bytes": 116654,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 122584,
+            "compress_sec": 0.138838,
+            "decompress_sec": 0.000704,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 116654,
+            "compress_sec": 0.841606,
+            "decompress_sec": 0.002514,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 116744,
+            "compress_sec": 0.192222,
+            "decompress_sec": 0.007478,
+            "verified_lossless": true
+          }
+        }
+      },
+      "pressmark": {
+        "orig_sha256": "8d37d5dff55fe85fd5d27c5939f8b06eeb9f298d0b951803e81be0acb181b594",
+        "orig_size": 505184,
+        "spec_size": 559,
+        "payload_size": 89455,
+        "header_size": 64,
+        "total_wire_bytes": 90078,
+        "best_baseline_size": 116654,
+        "net_savings_bytes": 26576,
+        "net_savings_pct": 22.7819,
+        "codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058"
+      },
+      "pmrk_file": "data/btcusdt_1m_candles_holdout.pmrk"
+    },
+    {
+      "domain": "ethusdt_1m_candles",
+      "title": "ETHUSDT 1m Candles (Binance)",
+      "source_file": "eth_klines_1m.json",
+      "calibration_rows": 3000,
+      "holdout_rows": 3000,
+      "baselines": {
+        "raw_bytes": 495955,
+        "raw_sha256": "18b6eddb874e43ef8c99d4b420940eaebec3fbfd75c5c4571b61fa4751e9fb2f",
+        "best_name": "brotli-11",
+        "best_bytes": 105013,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 111171,
+            "compress_sec": 0.140378,
+            "decompress_sec": 0.000497,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 105013,
+            "compress_sec": 0.837949,
+            "decompress_sec": 0.002257,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 108356,
+            "compress_sec": 0.194117,
+            "decompress_sec": 0.006669,
+            "verified_lossless": true
+          }
+        }
+      },
+      "pressmark": {
+        "orig_sha256": "18b6eddb874e43ef8c99d4b420940eaebec3fbfd75c5c4571b61fa4751e9fb2f",
+        "orig_size": 495955,
+        "spec_size": 559,
+        "payload_size": 79146,
+        "header_size": 64,
+        "total_wire_bytes": 79769,
+        "best_baseline_size": 105013,
+        "net_savings_bytes": 25244,
+        "net_savings_pct": 24.0389,
+        "codec_id": "d0960430f239e6103590566138f9795dcbd7704752472fe8e55d63b056ee0058"
+      },
+      "pmrk_file": "data/ethusdt_1m_candles_holdout.pmrk"
+    },
+    {
+      "domain": "btcusdt_aggtrades",
+      "title": "BTCUSDT Trade Ticks / aggTrades (Binance)",
+      "source_file": "btc_aggtrades.json",
+      "calibration_rows": 3000,
+      "holdout_rows": 1000,
+      "baselines": {
+        "raw_bytes": 121369,
+        "raw_sha256": "31cbb01f4c20442523b8dad4252c1d71950147833eff4d3dd745a4c4442f66c0",
+        "best_name": "lzma-9",
+        "best_bytes": 7204,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 8139,
+            "compress_sec": 0.039948,
+            "decompress_sec": 9.4e-05,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 7628,
+            "compress_sec": 0.140585,
+            "decompress_sec": 0.000154,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 7204,
+            "compress_sec": 0.061038,
+            "decompress_sec": 0.000629,
+            "verified_lossless": true
+          }
+        }
+      },
+      "pressmark": {
+        "orig_sha256": "31cbb01f4c20442523b8dad4252c1d71950147833eff4d3dd745a4c4442f66c0",
+        "orig_size": 121369,
+        "spec_size": 505,
+        "payload_size": 4825,
+        "header_size": 64,
+        "total_wire_bytes": 5394,
+        "best_baseline_size": 7204,
+        "net_savings_bytes": 1810,
+        "net_savings_pct": 25.1249,
+        "codec_id": "6281dc44652c59054aa482f04e0dfb74da9a93b6e4d242da04ed149d8927ac31"
+      },
+      "pmrk_file": "data/btcusdt_aggtrades_holdout.pmrk"
+    },
+    {
+      "domain": "weather_telemetry",
+      "title": "Meteorological Sensor Telemetry (Open-Meteo ERA5)",
+      "source_file": "weather_telemetry.json",
+      "calibration_rows": 3312,
+      "holdout_rows": 1104,
+      "baselines": {
+        "raw_bytes": 236297,
+        "raw_sha256": "dfb436f245faeab27800db0b336042e3bd11de4e5370146fd6a3f77552526301",
+        "best_name": "brotli-11",
+        "best_bytes": 13431,
+        "entries": {
+          "zstd-19": {
+            "name": "zstd-19",
+            "compressed_bytes": 13835,
+            "compress_sec": 0.100285,
+            "decompress_sec": 0.000133,
+            "verified_lossless": true
+          },
+          "brotli-11": {
+            "name": "brotli-11",
+            "compressed_bytes": 13431,
+            "compress_sec": 0.36878,
+            "decompress_sec": 0.000257,
+            "verified_lossless": true
+          },
+          "lzma-9": {
+            "name": "lzma-9",
+            "compressed_bytes": 13648,
+            "compress_sec": 0.091089,
+            "decompress_sec": 0.001019,
+            "verified_lossless": true
+          }
+        }
+      },
+      "pressmark": {
+        "orig_sha256": "dfb436f245faeab27800db0b336042e3bd11de4e5370146fd6a3f77552526301",
+        "orig_size": 236297,
+        "spec_size": 885,
+        "payload_size": 5459,
+        "header_size": 64,
+        "total_wire_bytes": 6408,
+        "best_baseline_size": 13431,
+        "net_savings_bytes": 7023,
+        "net_savings_pct": 52.2895,
+        "codec_id": "445fd6bf6e7c7499de9b9359e7d70be920060084c4b32d5d83f7880608b4c937"
+      },
+      "pmrk_file": "data/weather_telemetry_holdout.pmrk"
+    }
+  ]
+}

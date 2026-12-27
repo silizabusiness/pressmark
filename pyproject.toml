@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pressmark"
+version = "0.2.0"
+description = "Pressmark v2 — Verifiable Lossless Compression Codec Market on Bittensor"
+readme = "MECHANISM.md"
+requires-python = ">=3.10"
+dependencies = [
+    "zstandard>=0.22.0",
+    "brotli>=1.1.0",
+]
+
+[project.optional-dependencies]
+subnet = ["bittensor>=9.0.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+pressmark = "pressmark.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pressmark*", "neurons*"]
