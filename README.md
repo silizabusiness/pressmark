@@ -1,8 +1,14 @@
 # Pressmark — Verifiable Lossless Compression Subnet on Bittensor
 
+![Pressmark](docs/profile/pressmark-banner.png)
+
 [![Bittensor Testnet](https://img.shields.io/badge/Bittensor_Testnet-NetUID_804-00e5a0?style=flat-square)](https://silizabusiness.github.io/pressmark/)
 [![Tests](https://img.shields.io/badge/pytest-11%2F11_passing-00e5a0?style=flat-square)](#reproduce-in-one-command)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-38bdf8?style=flat-square)](https://silizabusiness.github.io/pressmark/)
+
+![Pressmark live testnet inspector](docs/profile/pressmark-screen-1.png)
+
+![Pressmark multi-domain benchmarks](docs/profile/pressmark-screen-2.png)
 
 **Pressmark** is a Bittensor subnet (**Testnet NetUID 804**) where miners compete to discover **reusable, declarative lossless compression codecs** that beat `zstd-19`, `brotli-11`, and `lzma-9` on **unseen future holdout blocks** — verified byte-for-byte with SHA-256 inside a hardened CPU/RAM/timeout sandbox.
 
