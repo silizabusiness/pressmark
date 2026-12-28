@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pressmark — Verifiable Lossless Compression Subnet (Bittensor Testnet NetUID 804)</title>
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./logo.png" />
   <style>
     :root {
       --bg: #080c14;
@@ -35,7 +37,13 @@
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
       gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border);
     }
-    .brand { display: flex; flex-direction: column; gap: 8px; max-width: 720px; }
+    .brand { display: flex; flex-direction: column; gap: 8px; max-width: 760px; }
+    .brand-row { display: flex; align-items: center; gap: 14px; }
+    .brand-mark {
+      width: 52px; height: 52px; border-radius: 12px; flex: 0 0 auto;
+      border: 1px solid var(--border); background: #0b0c10;
+      object-fit: cover;
+    }
     .badges { display: flex; flex-wrap: wrap; gap: 8px; }
     .badge {
       display: inline-flex; align-items: center; gap: 6px;
@@ -147,7 +155,10 @@
           <span class="badge blue">Track 1 — Build a Subnet</span>
           <span class="badge">100% Lossless SHA-256</span>
         </div>
-        <h1>Pressmark v2</h1>
+        <div class="brand-row">
+          <img class="brand-mark" src="./logo.png" width="52" height="52" alt="Pressmark logo" />
+          <h1>Pressmark v2</h1>
+        </div>
         <p class="subtitle">
           Commit-before-holdout verifiable lossless compression subnet on Bittensor.
           Miners publish declarative codecs beating <code>zstd-19</code>, <code>brotli-11</code>, and <code>lzma-9</code>
