@@ -26,6 +26,7 @@
 | **Mechanism Specification** | [`MECHANISM.md`](./MECHANISM.md) |
 | **Live Testnet Deployment Proof** | [`deployments/testnet.json`](./deployments/testnet.json) |
 | **Pitch Summary** | [`PITCH.md`](./PITCH.md) |
+| **Pitch Deck (PDF)** | [`docs/profile/pressmark-pitch-deck.pdf`](docs/profile/pressmark-pitch-deck.pdf) |
 
 ---
 
