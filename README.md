@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://silizabusiness.github.io/pressmark/"><img src="https://img.shields.io/badge/Live_demo-0ea5e9?style=for-the-badge" alt="Live demo"></a>
-  <img src="https://img.shields.io/badge/Video-334155?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video">
+  <a href="https://github.com/silizabusiness/pressmark/releases/download/v1.0.0/pressmark-demo.mp4"><img src="https://img.shields.io/badge/Video-Watch_demo_MP4-e11d48?style=for-the-badge" alt="Demo video"></a>
   <a href="https://github.com/silizabusiness/pressmark/blob/main/deployments/testnet.json"><img src="https://img.shields.io/badge/Testnet_proof-00e5a0?style=for-the-badge" alt="Testnet proof"></a>
   <a href="https://github.com/silizabusiness/pressmark/blob/main/MECHANISM.md"><img src="https://img.shields.io/badge/Mechanism-38bdf8?style=for-the-badge" alt="Mechanism"></a>
 </p>
 
-**Demo video (YouTube):** `VIDEO_URL_PENDING`
+**Demo video:** [https://github.com/silizabusiness/pressmark/releases/download/v1.0.0/pressmark-demo.mp4](https://github.com/silizabusiness/pressmark/releases/download/v1.0.0/pressmark-demo.mp4)
 
 ### Verify in 30 seconds
 
