@@ -1,3 +1,27 @@
+<p align="center"><img src="media/readme-hero.jpg" alt="Pressmark live inspector: verifiable lossless compression subnet on Bittensor testnet" width="100%"></p>
+
+<p align="center"><strong>Miners commit a lossless codec before the holdout is revealed, and are scored on net wire savings against zstd-19, brotli-11 and lzma-9.</strong></p>
+
+<p align="center">
+  <a href="https://silizabusiness.github.io/pressmark/"><img src="https://img.shields.io/badge/Live_demo-0ea5e9?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/Video-334155?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video">
+  <a href="https://github.com/silizabusiness/pressmark/blob/main/deployments/testnet.json"><img src="https://img.shields.io/badge/Testnet_proof-00e5a0?style=for-the-badge" alt="Testnet proof"></a>
+  <a href="https://github.com/silizabusiness/pressmark/blob/main/MECHANISM.md"><img src="https://img.shields.io/badge/Mechanism-38bdf8?style=for-the-badge" alt="Mechanism"></a>
+</p>
+
+**Demo video (YouTube):** `VIDEO_URL_PENDING`
+
+### Verify in 30 seconds
+
+| # | Check | Open | What you should see |
+|---|---|---|---|
+| 1 | Live testnet inspector and .pmrk verifier | [silizabusiness.github.io/pressmark](https://silizabusiness.github.io/pressmark/) | Live state of Bittensor Testnet NetUID 804, multi-domain benchmarks, the .pmrk verifier and red-team results |
+| 2 | Testnet deployment proof | [deployments/testnet.json](https://github.com/silizabusiness/pressmark/blob/main/deployments/testnet.json) | NetUID 804 registration, extrinsics with block hashes, and the committed weights |
+| 3 | Incentive mechanism | [MECHANISM.md](https://github.com/silizabusiness/pressmark/blob/main/MECHANISM.md) | Commit-before-holdout scoring, anti-gaming rules and the UID 0 burn |
+| 4 | Pitch deck (PDF) | [pressmark-pitch-deck.pdf](https://silizabusiness.github.io/pressmark/profile/pressmark-pitch-deck.pdf) | The submission deck |
+
+---
+
 # Pressmark — Verifiable Lossless Compression Subnet on Bittensor
 
 ![Pressmark](docs/profile/pressmark-banner.png)
